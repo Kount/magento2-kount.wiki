@@ -2,7 +2,7 @@ There are two ways to install the Magento 2 Module
 
 # Using Composer
 * Requirements
-* * Magento 2.3.x
+ * Magento 2.3.x
 * * PHP 7.2.5 or above
 * Instructions
 * * run `composer require kount/magento2-kount`
