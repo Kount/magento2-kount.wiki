@@ -1,6 +1,6 @@
 There are two ways to install the Magento 2 Module
 
-# Using Composer
+# Using Composer (recommended)
 ### Requirements
 * Magento 2.3.x
 * PHP 7.2.5 or above
